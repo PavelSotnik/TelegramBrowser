@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест медиа контента</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .media-section { margin: 20px 0; padding: 20px; border: 1px solid #ddd; }
+        img, video, audio { max-width: 300px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>🌟 Тест медиа контента для Telegram Browser Bot</h1>
+    
+    <div class="media-section">
+        <h2>📸 Изображения</h2>
+        <img src="https://via.placeholder.com/300x200/4CAF50/white?text=Изображение+1" alt="Тестовое изображение 1">
+        <img src="https://via.placeholder.com/300x200/2196F3/white?text=Изображение+2" alt="Тестовое изображение 2">
+        <img src="https://picsum.photos/300/200?random=1" alt="Случайное изображение">
+    </div>
+
+    <div class="media-section">
+        <h2>🎬 Видео</h2>
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
+        <br>
+        <video controls>
+            <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_360x240_1mb.mp4" type="video/mp4">
+            Тестовое видео 2
+        </video>
+    </div>
+
+    <div class="media-section">
+        <h2>🎵 Аудио</h2>
+        <audio controls>
+            <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+            Ваш браузер не поддерживает аудио.
+        </audio>
+    </div>
+
+    <div class="media-section">
+        <h2>📄 Документы</h2>
+        <p>Ссылки на документы:</p>
+        <ul>
+            <li><a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">Тестовый PDF документ</a></li>
+            <li><a href="https://file-examples.com/storage/fe68c3b8675c71640ef9ac3/2017/10/file_example_DOC_100kB.doc">Пример DOC файла</a></li>
+            <li><a href="https://file-examples.com/storage/fe68c3b8675c71640ef9ac3/2017/10/file_example_XLS_10.xls">Пример Excel файла</a></li>
+        </ul>
+    </div>
+
+    <div class="media-section">
+        <h2>🔗 Обычные ссылки</h2>
+        <ul>
+            <li><a href="https://example.org">Example.org</a></li>
+            <li><a href="https://httpbin.org/html">HTTPBin HTML</a></li>
+            <li><a href="https://www.google.com">Google</a></li>
+        </ul>
+    </div>
+
+    <div class="media-section">
+        <h2>📝 Текстовый контент</h2>
+        <p>Этот текст поможет протестировать, как бот извлекает и отображает обычный текстовый контент страницы.</p>
+        <p>Здесь также есть <strong>форматированный</strong> и <em>стилизованный</em> текст.</p>
+    </div>
+
+    <script>
+        console.log('Тестовая страница загружена успешно!');
+    </script>
+</body>
+</html>
